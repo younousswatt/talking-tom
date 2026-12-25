@@ -1,0 +1,16 @@
+enum PetAction {
+  idle,
+  look,
+  pet,
+  laugh,
+  cry,
+  jump,
+  walk,
+  eat,
+  sleep,
+  talk,
+  bathe,
+  yawn,
+  celebrate,
+  bathroom,
+}
